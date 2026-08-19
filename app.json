@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "frontend",
+    "name": "DISFRUTA VERDE ERP",
     "slug": "frontend",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -16,10 +16,41 @@
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "READ_CALENDAR",
+        "WRITE_CALENDAR",
+        "READ_CONTACTS",
+        "WRITE_CONTACTS"
+      ]
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Permitir que la app acceda a tus fotos para asociar una imagen al cliente o la tarea.",
+          "cameraPermission": "Permitir que la app use la cámara para tomar una foto del cliente o la tarea."
+        }
+      ],
+      [
+        "expo-calendar",
+        {
+          "calendarPermission": "Permitir que la app acceda a tu calendario para sincronizar las tareas programadas."
+        }
+      ],
+      [
+        "expo-contacts",
+        {
+          "contactsPermission": "Permitir que la app acceda a tus contactos para guardar ahí a tus clientes."
+        }
+      ],
+      "expo-font",
+      "@react-native-community/datetimepicker",
+      "expo-sharing",
+      "expo-asset"
+    ]
   }
 }
